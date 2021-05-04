@@ -6,7 +6,7 @@
 
 
 
-| Condition                        | Playback State | Service running | Service has notification | Service as Foreground | stopForeground()                           | registerMediaButtonReceiver          |
+| Condition                        | Playback State | Service running | Service has notification | Service as Foreground | stop Foreground()                           | register MediaButtonReceiver          |
 |----------------------------------|----------------|-----------------|--------------------------|-----------------------|--------------------------------------------|--------------------------------------|
 | App starts, no resumable track   | STOPPED        | ?               | ✗                        | ✗                     | ✗                                          | Only possible if service is running. |
 | App starts, with resumable track | PAUSED         | ✓               | ✓                        | ?                     | ✗                                          | ✓                                    |
