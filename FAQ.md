@@ -9,5 +9,5 @@ If you can't find an answer to your question here, please check the [issues](htt
 
 * ### Why isn't Ultrasonic visible in Android Auto?  
   The most probable cause is that you've installed Ultrasonic from F-Droid, or from a Github release.  
-  Android Auto only displays applications installed from the Play Store by default, but luckily this can changed. Please [see this wiki page for details](https://github.com/ultrasonic/ultrasonic/wiki/Using-Ultrasonic-with-Android-Auto).
+  Android Auto only displays applications installed from the Play Store by default, but luckily this can be changed. Please [see this wiki page for details](https://github.com/ultrasonic/ultrasonic/wiki/Using-Ultrasonic-with-Android-Auto).
 
